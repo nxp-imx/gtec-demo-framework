@@ -33,6 +33,7 @@
 #include <cassert>
 #include <limits>
 #include <utility>
+#include <cstdint>
 
 namespace Fsl::DataBinding
 {

@@ -34,6 +34,7 @@
 #include <deque>
 #include <map>
 #include <memory>
+#include <cstdint>
 
 namespace Fsl
 {

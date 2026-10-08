@@ -36,6 +36,7 @@
 #include <memory>
 #include <string>
 #include <typeindex>
+#include <cstdint>
 
 namespace Fsl::DataBinding
 {
