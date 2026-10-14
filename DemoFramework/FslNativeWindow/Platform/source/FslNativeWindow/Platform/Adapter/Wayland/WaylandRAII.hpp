@@ -143,7 +143,18 @@ namespace Fsl
     {
       if (pVal != nullptr)
       {
-        wl_seat_release(pVal);
+        // The wl_seat.release request only exists since wl_seat version 5 (WL_SEAT_RELEASE_SINCE_VERSION).
+        // Calling wl_seat_release on an older proxy sends an invalid opcode which the compositor rejects as
+        // "error in client communication". Only call release when the bound proxy actually supports it,
+        // otherwise just destroy the client-side proxy.
+        if (wl_proxy_get_version(reinterpret_cast<wl_proxy*>(pVal)) >= WL_SEAT_RELEASE_SINCE_VERSION)
+        {
+          wl_seat_release(pVal);
+        }
+        else
+        {
+          wl_seat_destroy(pVal);
+        }
       }
     }
   };
