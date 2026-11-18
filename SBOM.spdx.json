@@ -2,31 +2,31 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-06-02T02:42:57Z",
+    "created": "2026-11-16T02:29:00Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.26"
+    "licenseListVersion": "3.28"
   },
-  "name": "gtec-demo-framework-lf-6.18.20-2.0.0",
+  "name": "gtec-demo-framework-lf-6.18.54-2.2.0",
   "dataLicense": "CC0-1.0",
   "hasExtractedLicensingInfos": [],
-  "documentNamespace": "https://nxp.com/spdx/86c5dee3-a738-4da2-87d3-bca15eabd4d4",
+  "documentNamespace": "https://nxp.com/spdx/091cb1fd-d721-404a-aa20-67999db58f42",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4",
+      "SPDXID": "SPDXRef-package-091cb1fd-d721-404a-aa20-67999db58f42",
       "name": "gtec-demo-framework",
-      "versionInfo": "lf-6.18.20-2.0.0",
-      "licenseConcluded": "BSD-3-Clause",
-      "licenseDeclared": "BSD-3-Clause",
-      "downloadLocation": "https://github.com/nxp-imx/gtec-demo-framework -b lf-6.18.20-2.0.0",
+      "versionInfo": "lf-6.18.54-2.2.0",
+      "licenseConcluded": "(BSD-3-Clause)",
+      "licenseDeclared": "(BSD-3-Clause)",
+      "downloadLocation": "https://github.com/nxp-imx/gtec-demo-framework -b lf-6.18.54-2.2.0",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4---b0519fdf-f189-4235-b1d7-6ee1ff15c6ae",
+      "SPDXID": "SPDXRef-package-b0519fdf-f189-4235-b1d7-6ee1ff15c6ae",
       "name": "fonts-open-sans",
       "versionInfo": "1.11",
       "licenseConcluded": "Apache-2.0",
@@ -39,7 +39,7 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4---0f90f27f-2c40-4a53-9ee5-e1e7afa052e7",
+      "SPDXID": "SPDXRef-package-0f90f27f-2c40-4a53-9ee5-e1e7afa052e7",
       "name": "Khronos Group - OpenVG",
       "versionInfo": "1.1",
       "licenseConcluded": "MIT",
@@ -52,7 +52,7 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4---8487e106-f955-4a1a-bcbb-66c163129738",
+      "SPDXID": "SPDXRef-package-8487e106-f955-4a1a-bcbb-66c163129738",
       "name": "Khronos Group - Vulkan",
       "versionInfo": "1.4",
       "licenseConcluded": "Apache-2.0",
@@ -64,7 +64,7 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4---b103f175-8751-478e-adcf-d1a94957fa89",
+      "SPDXID": "SPDXRef-package-b103f175-8751-478e-adcf-d1a94957fa89",
       "name": "SaschaWillems/Vulkan",
       "versionInfo": "VK_API_VERSION_105",
       "licenseConcluded": "MIT",
@@ -81,27 +81,27 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4"
+      "relatedSpdxElement": "SPDXRef-package-091cb1fd-d721-404a-aa20-67999db58f42"
     },
     {
-      "spdxElementId": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4",
+      "spdxElementId": "SPDXRef-package-091cb1fd-d721-404a-aa20-67999db58f42",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4---0f90f27f-2c40-4a53-9ee5-e1e7afa052e7"
+      "relatedSpdxElement": "SPDXRef-package-0f90f27f-2c40-4a53-9ee5-e1e7afa052e7"
     },
     {
-      "spdxElementId": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4",
+      "spdxElementId": "SPDXRef-package-091cb1fd-d721-404a-aa20-67999db58f42",
       "relationshipType": "DYNAMIC_LINK",
-      "relatedSpdxElement": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4---8487e106-f955-4a1a-bcbb-66c163129738"
+      "relatedSpdxElement": "SPDXRef-package-8487e106-f955-4a1a-bcbb-66c163129738"
     },
     {
-      "spdxElementId": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4",
+      "spdxElementId": "SPDXRef-package-091cb1fd-d721-404a-aa20-67999db58f42",
       "relationshipType": "DYNAMIC_LINK",
-      "relatedSpdxElement": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4---b0519fdf-f189-4235-b1d7-6ee1ff15c6ae"
+      "relatedSpdxElement": "SPDXRef-package-b0519fdf-f189-4235-b1d7-6ee1ff15c6ae"
     },
     {
-      "spdxElementId": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4",
+      "spdxElementId": "SPDXRef-package-091cb1fd-d721-404a-aa20-67999db58f42",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-86c5dee3-a738-4da2-87d3-bca15eabd4d4---b103f175-8751-478e-adcf-d1a94957fa89"
+      "relatedSpdxElement": "SPDXRef-package-b103f175-8751-478e-adcf-d1a94957fa89"
     }
   ]
 }
